@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        h1 {
+            /* text-align: center; */
+            color: purple;
+            font-size: 45px;
+            display: flex;
+            justify-content: center;
+
+            
+        }
+        .name {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 110px;
+            align-items: center;
+        }
+
+        input {
+            display: flex;
+            padding: 8px;
+            margin: 8px;
+            width: 200px;
+        }
+
+        .submit button {
+            background-color: brown;
+            color: black;
+            width: 15%;          
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .submit{
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .last {
+            color: blue;
+            font-size: 20px;
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .mail {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 100px;
+            align-items: center;
+        }
+
+        .password {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .gender {
+            display: flex;
+            color: blue;
+            font-size: 20px;
+        }
+
+        .gender div {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            width: 10%;
+            padding-left: 22px;
+        }
+
+        .mobile {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 90px;
+            align-items: center;
+        }
+
+        .address {
+            color: blue;
+            font-size: 20px;
+            display: flex;
+            gap: 80px;
+            align-items: center;
+
+        }
+        body {
+            
+            display: flex;
+            justify-content: center;
+            margin-left: 50px;
+            
+        }
+        form{
+            border: 1px black solid;
+            width: 500px;
+            background-color: grey;
+            
+        }
+    </style>
+<body>
+    <form>
+        <div>
+            <h1> registration form</h1>
+        </div>
+        <div class="name">
+            <div> name</div>
+            <input type="text">
+        </div>
+        <div class=" last">
+            <div>last name</div>
+            <input type="text">
+        </div>
+        <div class="mail">
+            <div>e-mail</div>
+            <input type="text">
+        </div>
+        <div class="password">
+            <div> password</div>
+            <input type="text">
+        </div>
+        <div class="gender">
+            <p>gender</p>
+            <div>
+                <input type="radio">
+                <span> male</span>
+            </div>
+            <div>
+                <input type="radio">
+                <span> female</span>
+            </div>
+            <div>
+                <input type="radio">
+                <span> other</span>
+            </div>
+        </div>
+        <div class="mobile">
+            <div>mobile</div>
+            <input type="text">
+        </div>
+        <div class="address">
+            <div>address</div>
+            <input type="text">
+        </div>
+        <section class="submit">
+            <button> submit</button>
+            <button> reset</button>
+        </section>
+    </form>
+</body>
+</head>
